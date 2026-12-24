@@ -1,4 +1,4 @@
-import d from './data.json'  assert { type: 'json' };
+import d from './data.json'  with { type: 'json' };
 
 // console.log(getData('PK'));
 
